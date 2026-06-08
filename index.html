@@ -1,0 +1,367 @@
+export default function App() {
+  const scrollTo = (id: string) => {
+    document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+  };
+
+  return (
+    <div className="min-h-screen bg-slate-50 text-slate-800">
+      {/* ── Navigation ── */}
+      <nav className="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div className="mx-auto flex max-w-5xl items-center justify-between px-6 py-3">
+          <span className="text-lg font-bold tracking-tight text-indigo-700">
+            Aiswarya<span className="text-slate-400">.S</span>
+          </span>
+          <div className="hidden sm:flex gap-6 text-sm font-medium text-slate-600">
+            <button onClick={() => scrollTo("about")} className="hover:text-indigo-600 transition-colors">About</button>
+            <button onClick={() => scrollTo("education")} className="hover:text-indigo-600 transition-colors">Education</button>
+            <button onClick={() => scrollTo("skills")} className="hover:text-indigo-600 transition-colors">Skills</button>
+            <button onClick={() => scrollTo("courses")} className="hover:text-indigo-600 transition-colors">Courses</button>
+            <button onClick={() => scrollTo("contact")} className="hover:text-indigo-600 transition-colors">Contact</button>
+          </div>
+        </div>
+      </nav>
+
+      {/* ── Hero ── */}
+      <section className="relative flex min-h-screen flex-col items-center justify-center bg-gradient-to-br from-indigo-950 via-indigo-900 to-slate-900 px-6 text-center text-white">
+        <div className="absolute inset-0 overflow-hidden">
+          <div className="absolute -top-40 -left-40 h-80 w-80 rounded-full bg-indigo-500/10 blur-3xl" />
+          <div className="absolute -bottom-40 -right-40 h-80 w-80 rounded-full bg-violet-500/10 blur-3xl" />
+        </div>
+
+        <div className="relative z-10 max-w-3xl space-y-6">
+          <div className="mx-auto mb-4 flex h-28 w-28 items-center justify-center rounded-full border-4 border-indigo-400/40 bg-indigo-800/60 text-4xl font-bold text-white shadow-2xl shadow-indigo-500/30">
+            AS
+          </div>
+          <h1 className="text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl">
+            Aiswarya S
+          </h1>
+          <p className="mx-auto max-w-xl text-lg text-indigo-200/80 sm:text-xl">
+            BCA Student · Data Analytics Enthusiast · Aspiring Programmer
+          </p>
+          <p className="mx-auto max-w-2xl text-indigo-300/60 text-sm sm:text-base">
+            Currently pursuing BCA (3rd Year) · Intern at IIT Palakkad
+          </p>
+          <div className="flex flex-wrap justify-center gap-4 pt-4">
+            <a
+              href="#contact"
+              className="rounded-lg bg-indigo-500 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-indigo-500/30 transition hover:bg-indigo-400"
+            >
+              Get in Touch
+            </a>
+            <a
+              href="https://linkedin.com/in/aiswarya-s"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-lg border border-indigo-400/40 px-6 py-3 text-sm font-semibold text-indigo-200 transition hover:bg-indigo-800/50"
+            >
+              LinkedIn Profile
+            </a>
+          </div>
+        </div>
+
+        <div className="absolute bottom-8 animate-bounce">
+          <svg className="h-6 w-6 text-indigo-400/60" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+            <path strokeLinecap="round" strokeLinejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+          </svg>
+        </div>
+      </section>
+
+      {/* ── About ── */}
+      <section id="about" className="scroll-mt-16 px-6 py-20 sm:py-28">
+        <div className="mx-auto max-w-4xl">
+          <h2 className="mb-2 text-sm font-semibold uppercase tracking-widest text-indigo-600">
+            About Me
+          </h2>
+          <h3 className="mb-8 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
+            Passionate about data &amp; code
+          </h3>
+          <div className="grid gap-10 md:grid-cols-2">
+            <div className="space-y-4 text-slate-600 leading-relaxed">
+              <p>
+                I am <strong className="text-slate-800">Aiswarya S</strong>, a motivated BCA (Bachelor of Computer
+                Applications) student currently in my <strong>3rd year</strong>. I have cultivated a strong foundation in
+                programming languages including <strong>Python, C, and SQL</strong>, along with practical skills in
+                <strong> Excel and Networking</strong>.
+              </p>
+              <p>
+                My passion lies in uncovering insights from data and building efficient, clean code. I am actively
+                looking ahead for opportunities in <strong>Data Analytics, Programming, and related domains</strong>{" "}
+                where I can apply my technical skills and continue to grow as a professional.
+              </p>
+              <p>
+                Beyond academics, I have pursued multiple online add-on courses from reputed institutions like{" "}
+                <strong>IIT Bombay</strong> and <strong>Srishti Innovative</strong>, and am currently gaining hands-on
+                experience as an intern at <strong>IIT Palakkad</strong>.
+              </p>
+            </div>
+            <div className="rounded-2xl bg-white p-8 shadow-lg ring-1 ring-slate-200/50">
+              <h4 className="mb-4 text-lg font-semibold text-slate-900">Quick Facts</h4>
+              <ul className="space-y-3 text-sm text-slate-600">
+                <li className="flex items-start gap-3">
+                  <span className="mt-0.5 h-2 w-2 rounded-full bg-indigo-500" />
+                  <span><strong>Name:</strong> Aiswarya S</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <span className="mt-0.5 h-2 w-2 rounded-full bg-indigo-500" />
+                  <span><strong>Program:</strong> BCA – 3rd Year</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <span className="mt-0.5 h-2 w-2 rounded-full bg-indigo-500" />
+                  <span><strong>Current Internship:</strong> IIT Palakkad</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <span className="mt-0.5 h-2 w-2 rounded-full bg-indigo-500" />
+                  <span><strong>Interest Areas:</strong> Data Analytics, Programming, Networking</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <span className="mt-0.5 h-2 w-2 rounded-full bg-indigo-500" />
+                  <span><strong>LinkedIn:</strong> Active profile with a growing network</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Education ── */}
+      <section id="education" className="scroll-mt-16 bg-white px-6 py-20 sm:py-28">
+        <div className="mx-auto max-w-4xl">
+          <h2 className="mb-2 text-sm font-semibold uppercase tracking-widest text-indigo-600">
+            Education
+          </h2>
+          <h3 className="mb-12 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
+            Academic Background
+          </h3>
+
+          <div className="relative border-l-2 border-indigo-200 pl-8 space-y-12">
+            <div className="relative">
+              <div className="absolute -left-[2.35rem] top-0 h-5 w-5 rounded-full border-2 border-indigo-500 bg-white" />
+              <h4 className="text-xl font-semibold text-slate-900">Bachelor of Computer Applications (BCA)</h4>
+              <p className="text-sm text-indigo-600 font-medium">3rd Year · Present</p>
+              <p className="mt-2 text-slate-600">
+                Currently pursuing BCA with a focus on programming fundamentals, database management, data structures,
+                networking, and software development practices.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Skills ── */}
+      <section id="skills" className="scroll-mt-16 bg-slate-50 px-6 py-20 sm:py-28">
+        <div className="mx-auto max-w-4xl">
+          <h2 className="mb-2 text-sm font-semibold uppercase tracking-widest text-indigo-600">
+            Skills
+          </h2>
+          <h3 className="mb-12 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
+            Technical Toolkit
+          </h3>
+
+          <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-5">
+            {[
+              { name: "Python", level: "Advanced", color: "bg-blue-500" },
+              { name: "C", level: "Intermediate", color: "bg-sky-600" },
+              { name: "SQL", level: "Intermediate", color: "bg-orange-500" },
+              { name: "Excel", level: "Advanced", color: "bg-green-600" },
+              { name: "Networking", level: "Intermediate", color: "bg-purple-500" },
+            ].map((skill) => (
+              <div
+                key={skill.name}
+                className="group rounded-xl bg-white p-5 text-center shadow-sm ring-1 ring-slate-200/50 transition hover:shadow-md hover:-translate-y-1"
+              >
+                <div className={`mx-auto mb-3 h-10 w-10 rounded-lg ${skill.color} flex items-center justify-center text-white text-xs font-bold`}>
+                  {skill.name.slice(0, 2).toUpperCase()}
+                </div>
+                <h4 className="font-semibold text-slate-900">{skill.name}</h4>
+                <p className="mt-1 text-xs text-slate-500">{skill.level}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── Courses & Certifications ── */}
+      <section id="courses" className="scroll-mt-16 bg-white px-6 py-20 sm:py-28">
+        <div className="mx-auto max-w-4xl">
+          <h2 className="mb-2 text-sm font-semibold uppercase tracking-widest text-indigo-600">
+            Courses &amp; Certifications
+          </h2>
+          <h3 className="mb-12 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
+            Lifelong Learning
+          </h3>
+
+          <div className="grid gap-6 md:grid-cols-2">
+            {/* IIT Bombay - e-SIM */}
+            <div className="rounded-xl border border-slate-200 bg-slate-50 p-6 transition hover:shadow-md">
+              <div className="mb-3 flex items-center gap-3">
+                <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-indigo-100 text-indigo-700 text-sm font-bold">
+                  IIT
+                </div>
+                <div>
+                  <h4 className="font-semibold text-slate-900">e-SIM Online Course</h4>
+                  <p className="text-xs text-slate-500">IIT Bombay</p>
+                </div>
+              </div>
+              <p className="text-sm text-slate-600">
+                Completed an add-on course on e-SIM (Electronic Simulation) through IIT Bombay's online platform,
+                gaining hands-on experience with simulation tools.
+              </p>
+            </div>
+
+            {/* IIT Bombay - GIMP */}
+            <div className="rounded-xl border border-slate-200 bg-slate-50 p-6 transition hover:shadow-md">
+              <div className="mb-3 flex items-center gap-3">
+                <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-indigo-100 text-indigo-700 text-sm font-bold">
+                  IIT
+                </div>
+                <div>
+                  <h4 className="font-semibold text-slate-900">GIMP Workshop</h4>
+                  <p className="text-xs text-slate-500">IIT Bombay</p>
+                </div>
+              </div>
+              <p className="text-sm text-slate-600">
+                Completed an add-on course on GIMP (GNU Image Manipulation Program), developing skills in image
+                editing, graphic design, and digital content creation.
+              </p>
+            </div>
+
+            {/* Additional IIT Bombay Courses */}
+            <div className="rounded-xl border border-slate-200 bg-slate-50 p-6 transition hover:shadow-md">
+              <div className="mb-3 flex items-center gap-3">
+                <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-indigo-100 text-indigo-700 text-sm font-bold">
+                  IIT
+                </div>
+                <div>
+                  <h4 className="font-semibold text-slate-900">Additional Add-on Courses</h4>
+                  <p className="text-xs text-slate-500">IIT Bombay</p>
+                </div>
+              </div>
+              <p className="text-sm text-slate-600">
+                Completed several other add-on courses from IIT Bombay, expanding knowledge across various
+                computational and technical domains.
+              </p>
+            </div>
+
+            {/* Srishti Innovative - Data Analytics */}
+            <div className="rounded-xl border border-slate-200 bg-slate-50 p-6 transition hover:shadow-md">
+              <div className="mb-3 flex items-center gap-3">
+                <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-emerald-100 text-emerald-700 text-sm font-bold">
+                  SI
+                </div>
+                <div>
+                  <h4 className="font-semibold text-slate-900">Data Analytics Add-on Course</h4>
+                  <p className="text-xs text-slate-500">Srishti Innovative</p>
+                </div>
+              </div>
+              <p className="text-sm text-slate-600">
+                Completed a comprehensive add-on course on Data Analytics from Srishti Innovative, covering data
+                visualization, statistical analysis, and analytical tools.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Internship ── */}
+      <section className="scroll-mt-16 bg-gradient-to-br from-indigo-950 via-indigo-900 to-slate-900 px-6 py-20 text-white sm:py-28">
+        <div className="mx-auto max-w-4xl text-center">
+          <h2 className="mb-2 text-sm font-semibold uppercase tracking-widest text-indigo-300">
+            Current Experience
+          </h2>
+          <h3 className="mb-8 text-3xl font-bold tracking-tight sm:text-4xl">
+            Internship at IIT Palakkad
+          </h3>
+          <div className="mx-auto max-w-2xl space-y-4 text-indigo-200/80 leading-relaxed">
+            <p>
+              Currently undergoing an internship at the prestigious{" "}
+              <strong className="text-white">Indian Institute of Technology Palakkad</strong>. This opportunity is
+              allowing me to apply my academic knowledge in a real-world research environment, collaborate with
+              experienced professionals, and deepen my technical expertise.
+            </p>
+            <p className="text-sm text-indigo-300/60">
+              Duration: Ongoing · IIT Palakkad, Kerala
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Contact ── */}
+      <section id="contact" className="scroll-mt-16 bg-white px-6 py-20 sm:py-28">
+        <div className="mx-auto max-w-4xl">
+          <h2 className="mb-2 text-sm font-semibold uppercase tracking-widest text-indigo-600">
+            Contact
+          </h2>
+          <h3 className="mb-12 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
+            Let's Connect
+          </h3>
+
+          <div className="grid gap-8 md:grid-cols-2">
+            <div className="space-y-6">
+              <p className="text-slate-600">
+                I am actively seeking opportunities in <strong>Data Analytics, Programming, and related fields</strong>.
+                If you have a role that aligns with my skills and aspirations, I would love to hear from you!
+              </p>
+
+              <div className="space-y-4">
+                <div className="flex items-center gap-4">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-indigo-100 text-indigo-700">
+                    <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                      <path strokeLinecap="round" strokeLinejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p className="text-sm font-medium text-slate-900">Phone</p>
+                    <p className="text-sm text-slate-600">+91 1234567890</p>
+                  </div>
+                </div>
+
+                <div className="flex items-center gap-4">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-indigo-100 text-indigo-700">
+                    <svg className="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                      <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p className="text-sm font-medium text-slate-900">LinkedIn</p>
+                    <a
+                      href="https://linkedin.com/in/aiswarya-s"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-sm text-indigo-600 hover:text-indigo-500 hover:underline"
+                    >
+                      linkedin.com/in/aiswarya-s
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div className="rounded-xl bg-slate-50 p-8 ring-1 ring-slate-200/50">
+              <h4 className="mb-4 text-lg font-semibold text-slate-900">Open to Opportunities</h4>
+              <p className="mb-6 text-sm text-slate-600">
+                I am looking for roles in:
+              </p>
+              <ul className="space-y-3 text-sm text-slate-600">
+                {["Data Analytics", "Programming & Software Development", "Database Management", "Networking", "IT Support & Related Areas"].map((role) => (
+                  <li key={role} className="flex items-center gap-3">
+                    <span className="h-2 w-2 rounded-full bg-indigo-500" />
+                    {role}
+                  </li>
+                ))}
+              </ul>
+              <div className="mt-6 rounded-lg bg-indigo-100 px-4 py-3 text-sm text-indigo-800">
+                📩 <strong>Let's connect!</strong> Reach out on LinkedIn or give me a call.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Footer ── */}
+      <footer className="border-t border-slate-200 bg-white px-6 py-8 text-center text-sm text-slate-500">
+        <p>&copy; {new Date().getFullYear()} Aiswarya S. All rights reserved.</p>
+        <p className="mt-1 text-xs text-slate-400">Built with React + Tailwind CSS</p>
+      </footer>
+    </div>
+  );
+}
